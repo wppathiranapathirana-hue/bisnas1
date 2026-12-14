@@ -1,0 +1,37 @@
+Role & Objective:
+Act as an expert UI/UX designer and full-stack web developer. Build a modern, professional, multi-division corporate website for Shank Private Limited, a versatile enterprise operating across five distinct industries: Gems & Jewelry, Construction, Fitness & Gym, Tourism & Hospitality, and Web Development.
+Brand Identity & Visual Style:
+Company Name: Shank Private Limited
+Tone: Trustworthy, innovative, upscale, and dynamic.
+Color Palette: Deep Navy Blue (#0F172A) and Charcoal (#1E293B) as primary corporate colors, paired with Luxury Gold (#D4AF37) for elegance and crisp White (#FFFFFF) for readability.
+Typography: Clean, modern sans-serif fonts (e.g., Plus Jakarta Sans or Inter) with bold, authoritative headings.
+Layout: Fully responsive, mobile-first design with smooth scroll animations and clear visual separation between business divisions.
+Website Structure & Pages:
+Header / Navigation Bar (Sticky):
+Left: Shank Private Limited logo placeholder.
+Center: Links to Home, About Us, Our Divisions (Dropdown), Portfolio/Projects, Contact.
+Right: High-contrast "Get a Quote" CTA button.
+Hero Section (Home):
+Headline: "Building Excellence Across Industries."
+Subheadline: "Shank Private Limited brings together world-class craftsmanship, modern infrastructure, wellness, travel experiences, and digital innovation under one trusted name."
+CTAs: Two buttons — "Explore Our Divisions" and "Contact Us".
+Visual: A sleek split-screen or dynamic slider showcasing high-resolution imagery representing gems, architecture, fitness, travel, and coding.
+Core Business Divisions (5 Interactive Cards / Sections):
+Create a dedicated showcase grid where each division has its own icon, brief summary, key services, and a "Learn More" button:
+1. Shank Gems: Ethical sourcing, fine gemstones (sapphires, rubies, emeralds), custom jewelry design, and international export.
+2. Shank Construction: Residential and commercial building projects, architectural planning, renovations, and civil engineering.
+3. Shank Fitness & Gym: State-of-the-art gym facilities, personal training, nutrition coaching, and corporate wellness memberships.
+4. Shank Tourism: Curated tour packages, luxury transport, hotel bookings, and bespoke travel experiences.
+5. Shank Web Solutions: Custom website design, e-commerce platforms, web applications, and digital branding.
+About Shank Private Limited:
+Company mission, vision, and commitment to quality across diverse sectors.
+Key trust metrics counter (e.g., 5 Industries, 100+ Projects Completed, Dedicated Expert Teams, 24/7 Client Support).
+Featured Projects / Showcase Gallery:
+Filterable portfolio tabs (All, Gems, Construction, Gym, Tourism, Web Dev) displaying sample work, tour highlights, completed buildings, and websites.
+Smart Inquiry & Contact Section:
+Interactive contact form featuring a "Select Business Division" dropdown so inquiries route directly to the right department (Gems, Construction, Gym, Tourism, or Web Development).
+Company address, phone number, email, WhatsApp quick-chat button, and embedded map placeholder.
+Footer:
+Quick links to all 5 divisions, social media icons, privacy policy, and copyright notice for Shank Private Limited.
+Technical Requirements:
+Fast loading speed, SEO-friendly semantic HTML tags, clean code structure, and accessible contrast ratios.
